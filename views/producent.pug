@@ -4,6 +4,9 @@ block content
   .container.page-content
     a.back-link(href="/producenci") ← Wróć do listy producentów
 
+    if dodano
+      p.form-success(role="status") Producent został dodany do bazy.
+
     h1
       if producent.stronaWWW
         a.link-producent(href=producent.stronaWWW target="_blank" rel="noopener noreferrer")= producent.nazwa

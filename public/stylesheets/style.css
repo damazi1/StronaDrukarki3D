@@ -555,3 +555,67 @@ body {
 .kraj-filter .btn {
   padding: 0.5rem 1rem;
 }
+
+/* Producenci - formularz dodawania */
+.add-producent {
+  margin-bottom: 1.5rem;
+}
+
+.add-producent summary {
+  display: inline-block;
+}
+
+.filament-form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  color: var(--text-main);
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.filament-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.filament-checkboxes legend {
+  padding: 0 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.filament-form .filament-checkboxes label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.filament-form .filament-checkboxes input {
+  width: auto;
+}
+
+.form-errors {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem 0.75rem 2rem;
+  color: #f87171;
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  border-radius: 6px;
+}
+
+.form-success {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.4);
+  border-radius: 6px;
+}

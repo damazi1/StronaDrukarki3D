@@ -34,6 +34,43 @@ block content
         a.btn(class=wybranyKraj ? 'btn-secondary' : 'btn-primary' href="/producenci#producenci-filamentow") Wszystkie (#{liczbaWszystkich})
         each kraj in kraje
           a.btn(class=wybranyKraj === kraj.nazwa ? 'btn-primary' : 'btn-secondary' href=`/producenci?kraj=${encodeURIComponent(kraj.nazwa)}#producenci-filamentow`) #{kraj.nazwa} (#{kraj.liczba})
+
+    details.add-filament.add-producent#dodaj-producenta(open=bledy.length > 0)
+      summary.btn.btn-primary Dodaj producenta
+      if bledy.length
+        ul.form-errors(role="alert")
+          each blad in bledy
+            li= blad
+      form.filament-form(method="POST" action="/producenci#dodaj-producenta")
+        .form-field
+          label(for="nazwa") Nazwa
+          input#nazwa(type="text" name="nazwa" maxlength="60" required value=formularz.nazwa)
+        .form-field
+          label(for="rokZalozenia") Rok założenia
+          input#rokZalozenia(type="number" name="rokZalozenia" min="1900" max=new Date().getFullYear() required value=formularz.rokZalozenia)
+        .form-field
+          label(for="kraj") Kraj
+          input#kraj(type="text" name="kraj" list="lista-krajow" maxlength="40" required value=formularz.kraj)
+          datalist#lista-krajow
+            each kraj in kraje
+              option(value=kraj.nazwa)
+        .form-field
+          label(for="miasto") Miasto
+          input#miasto(type="text" name="miasto" maxlength="60" required value=formularz.miasto)
+        .form-field.form-field-wide
+          label(for="stronaWWW") Strona WWW
+          input#stronaWWW(type="url" name="stronaWWW" placeholder="https://" value=formularz.stronaWWW)
+        .form-field.form-field-wide
+          label(for="opis") Opis
+          textarea#opis(name="opis" rows="3" maxlength="500")= formularz.opis
+        fieldset.form-field.form-field-wide.filament-checkboxes
+          legend Oferowane filamenty
+          each filament in filamenty
+            label
+              input(type="checkbox" name="filamenty" value=filament.nazwa checked=(formularz.filamenty || []).includes(filament.nazwa))
+              |  #{filament.nazwa}
+        button.btn.btn-primary(type="submit") Zapisz producenta
+
     if producenci.length
       .grid-3
         each producent in producenci

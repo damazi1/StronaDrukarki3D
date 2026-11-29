@@ -4,8 +4,10 @@ const { createClient } = require('redis');
 
 const MAX_RECONNECT_ATTEMPTS = 5;
 
+const REDIS_URL = process.env.REDIS_URL || 'redis://localhost:6379/1';
+
 const redisClient = createClient({
-  url: process.env.REDIS_URL || 'redis://localhost:6379/1',
+  url: REDIS_URL,
   socket: {
     // Ponawiaj połączenie co 500 ms, po 5 nieudanych próbach przerwij
     reconnectStrategy: (retries) => (retries >= MAX_RECONNECT_ATTEMPTS
@@ -29,7 +31,7 @@ async function loadRedisFunctions() {
 async function connectRedis() {
   if (!redisClient.isOpen) {
     await redisClient.connect();
-    console.log('Połączono z Redis (db1)');
+    console.log(`Połączono z Redis (${REDIS_URL})`);
     await loadRedisFunctions();
   }
   return redisClient;
