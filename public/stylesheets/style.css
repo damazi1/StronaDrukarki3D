@@ -508,3 +508,12 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+  .link-producent {
+    color: #e65100;
+    text-decoration: none;
+    }
+  .link-producent:hover {
+    color: #ff8f00;
+    text-decoration: underline;
+  }

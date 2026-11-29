@@ -27,3 +27,16 @@ block content
           |  Chen Chun, Ao Danjun, Liu Huilin, Tang Jingke
         h3 Druk 3D dla każdego
         p Firma, która dzięki serii Ender-3 przyczyniła się do popularyzacji druku 3D i obecnie rozwija szybkie modele K1 oraz Ender.
+
+    h2 Producenci filamentów
+    if producenci.length
+      .grid-3
+        each producent in producenci
+          .card
+            h3= producent.nazwa
+            p #{producent.kraj} - #{producent.miasto}
+            if producent.stronaWWW
+              p
+                a.link-producent(href=producent.stronaWWW target="_blank" rel="noopener noreferrer")= producent.stronaWWW
+    else
+      p Brak producentów w bazie danych.
