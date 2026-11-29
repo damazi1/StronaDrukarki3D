@@ -8,6 +8,7 @@ const debug = require('debug')('projektzaliczeniowy:server');
 const http = require('http');
 
 const app = require('../app');
+const { connectRedis } = require('../db/redis.js');
 /**
  * Normalize a port into a number, string, or false.
  */
@@ -46,12 +47,17 @@ const server = http.createServer(app);
  * Listen on provided port, on all network interfaces.
  */
 
-server.listen(port);
+/* eslint no-console: 0 */
+connectRedis()
+  .then(() => server.listen(port))
+  .catch((err) => {
+    console.error('Nie udało się połączyć z Redis:', err.message);
+    process.exit(1);
+  });
 
 /**
  * Event listener for HTTP server "error" event.
  */
-/* eslint no-console: 0 */
 server.on('error', (error) => {
   if (error.syscall !== 'listen') {
     throw error;
