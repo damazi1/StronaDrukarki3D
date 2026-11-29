@@ -1,0 +1,55 @@
+extends layout
+
+block content
+  .container.page-content
+    a.back-link(href="/producenci") ← Wróć do listy producentów
+
+    h1 Filtrowanie skryptem
+    p.lead Wyszukiwanie producentów według roku założenia i kraju. Dane filtruje funkcja Lua #[code producenci_rok] zapisana w Redisie i wywoływana poleceniem FCALL.
+
+    form.skrypt-form(method="GET" action="/producenci/skrypt")
+      .form-field
+        label(for="rokOd") Rok od
+        input#rokOd(type="number" name="rokOd" min="1800" max="2100" required value=formularz.rokOd placeholder="np. 2010")
+      .form-field
+        label(for="rokDo") Rok do
+        input#rokDo(type="number" name="rokDo" min="1800" max="2100" required value=formularz.rokDo placeholder="np. 2015")
+      .form-field
+        label(for="kraj") Kraj
+        input#kraj(type="text" name="kraj" list="lista-krajow" maxlength="40" required value=formularz.kraj)
+        datalist#lista-krajow
+          each kraj in kraje
+            option(value=kraj.nazwa)
+      .form-actions
+        button.btn.btn-primary(type="submit") Wyszukaj
+        a.btn.btn-secondary(href="/producenci/skrypt") Wyczyść
+
+    if bledy.length
+      ul.form-errors(role="alert")
+        each blad in bledy
+          li= blad
+
+    if wyniki
+      p.skrypt-polecenie
+        | Wykonane polecenie:
+        code= polecenie
+
+      if wyniki.length
+        p.filter-result Znaleziono producentów: #{wyniki.length}
+        table.data-table
+          thead
+            tr
+              th ID
+              th Nazwa
+              th Miasto
+              th Rok założenia
+          tbody
+            each producent in wyniki
+              tr
+                td= producent.id
+                td
+                  a.link-producent(href=`/producenci/${producent.id}`)= producent.nazwa
+                td= producent.miasto
+                td= producent.rokZalozenia
+      else
+        p.filter-result Brak producentów z kraju #{formularz.kraj} założonych w podanych latach.

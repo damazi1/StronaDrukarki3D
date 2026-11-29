@@ -223,6 +223,57 @@ exports.addProducent = async (req, res, next) => {
   }
 };
 
+// Strona wyszukiwania producentów funkcją Lua producenci_rok (db/druk3d.lua)
+exports.getSkryptPage = async (req, res, next) => {
+  const tekst = (wartosc) => (typeof wartosc === 'string' ? wartosc.trim() : '');
+  const formularz = {
+    rokOd: tekst(req.query.rokOd),
+    rokDo: tekst(req.query.rokDo),
+    kraj: tekst(req.query.kraj) || 'Polska'
+  };
+  // Formularz wysłany = w adresie są parametry wyszukiwania
+  const wyslano = 'rokOd' in req.query || 'rokDo' in req.query;
+  const bledy = [];
+  let wyniki = null;
+  let polecenie = '';
+
+  try {
+    const kraje = await getKraje();
+
+    if (wyslano) {
+      const rokOd = Number(formularz.rokOd);
+      const rokDo = Number(formularz.rokDo);
+      if (!Number.isInteger(rokOd) || !Number.isInteger(rokDo) || formularz.rokOd === '' || formularz.rokDo === '') {
+        bledy.push('Podaj rok od i rok do jako liczby całkowite.');
+      }
+      if (!/^[\p{L}][\p{L} -]{1,39}$/u.test(formularz.kraj)) {
+        bledy.push('Podaj kraj (2-40 znaków, tylko litery, spacje i myślniki).');
+      }
+
+      if (bledy.length === 0) {
+        const args = [String(rokOd), String(rokDo), formularz.kraj];
+        polecenie = `FCALL producenci_rok 0 ${args.join(' ')}`;
+        // FCALL_RO - funkcja ma flagę no-writes, więc może działać w trybie tylko do odczytu
+        const odpowiedz = await redisClient.fCallRo('producenci_rok', { arguments: args });
+        wyniki = odpowiedz.map(([id, nazwa, miasto, rokZalozenia]) => ({
+          id, nazwa, miasto, rokZalozenia
+        }));
+      }
+    }
+
+    return res.status(bledy.length ? 400 : 200).render('producenci-skrypt', {
+      title: 'Filtrowanie skryptem',
+      kraje,
+      formularz,
+      bledy,
+      wyniki,
+      polecenie
+    });
+  } catch (err) {
+    return next(err);
+  }
+};
+
 exports.getProducentPage = async (req, res, next) => {
   const id = Number(req.params.id);
   if (!Number.isInteger(id) || id < 1) {
