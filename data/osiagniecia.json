@@ -1,0 +1,159 @@
+[
+  {
+    "Index": 1,
+    "Nazwa": "Budowa drukarki typu Prusa i CoreXY",
+    "Data": "2026-04-08",
+    "Opis": "Samodzielny montaż dwóch drukarek, kalibracja i testy wydruku.",
+    "Zakonczone": true,
+    "Wyroznienie": false,
+    "Ocena": 4.75,
+    "Budzet": 2350.5,
+    "Uczestnicy": [
+      {
+        "Id": 1,
+        "Imie": "Dawid",
+        "Nazwisko": "Ziora",
+        "Stanowisko": "Przewodniczący",
+        "Koordynator": true
+      },
+      {
+        "Id": 2,
+        "Imie": "Anna",
+        "Nazwisko": "Kowalska",
+        "Stanowisko": "Członek",
+        "Koordynator": false
+      }
+    ],
+    "Adres": {
+      "Miejsce": "Pracownia druku 3D, sala 112",
+      "Ulica": "ul. Akademicka 16",
+      "Miasto": "Gliwice",
+      "Wspolrzedne": {
+        "Szerokosc": 50.2889,
+        "Dlugosc": 18.6772
+      }
+    },
+    "Tagi": [
+      { "Id": 1, "Nazwa": "Budowa drukarki" },
+      { "Id": 2, "Nazwa": "Kalibracja" }
+    ],
+    "UzyteFilamenty": ["PLA", "PET-G"],
+    "DataUtworzeniaWpisu": "2026-04-09T18:30:00+02:00"
+  },
+  {
+    "Index": 2,
+    "Nazwa": "Prezentacja na dniach otwartych",
+    "Data": "2026-05-02",
+    "Opis": "Pokazy druku 3D i demonstracja prototypów dla kandydatów.",
+    "Zakonczone": true,
+    "Wyroznienie": true,
+    "Ocena": 4.9,
+    "Budzet": 480.75,
+    "Uczestnicy": [
+      {
+        "Id": 3,
+        "Imie": "Piotr",
+        "Nazwisko": "Nowak",
+        "Stanowisko": "Skarbnik",
+        "Koordynator": true
+      }
+    ],
+    "Adres": {
+      "Miejsce": "Hol główny uczelni",
+      "Ulica": "ul. Akademicka 2A",
+      "Miasto": "Gliwice",
+      "Wspolrzedne": {
+        "Szerokosc": 50.2884,
+        "Dlugosc": 18.6779
+      }
+    },
+    "Tagi": [
+      { "Id": 3, "Nazwa": "Promocja" },
+      { "Id": 4, "Nazwa": "Prezentacja" }
+    ],
+    "UzyteFilamenty": ["PLA Silk", "Wood PLA"],
+    "DataUtworzeniaWpisu": "2026-05-03T09:15:00+02:00"
+  },
+  {
+    "Index": 3,
+    "Nazwa": "Pierwsze zajęcia na kole naukowym",
+    "Data": "2026-02-14",
+    "Opis": "Wprowadzenie do technologii FDM i SLA oraz podstaw modelowania 3D.",
+    "Zakonczone": true,
+    "Wyroznienie": false,
+    "Ocena": 4.6,
+    "Budzet": 150.25,
+    "Uczestnicy": [
+      {
+        "Id": 1,
+        "Imie": "Dawid",
+        "Nazwisko": "Ziora",
+        "Stanowisko": "Przewodniczący",
+        "Koordynator": true
+      },
+      {
+        "Id": 4,
+        "Imie": "Marta",
+        "Nazwisko": "Wiśniewska",
+        "Stanowisko": "Sekretarz",
+        "Koordynator": false
+      }
+    ],
+    "Adres": {
+      "Miejsce": "Pracownia druku 3D, sala 112",
+      "Ulica": "ul. Akademicka 16",
+      "Miasto": "Gliwice",
+      "Wspolrzedne": {
+        "Szerokosc": 50.2889,
+        "Dlugosc": 18.6772
+      }
+    },
+    "Tagi": [
+      { "Id": 5, "Nazwa": "Szkolenie" },
+      { "Id": 6, "Nazwa": "Modelowanie 3D" }
+    ],
+    "UzyteFilamenty": ["PLA"],
+    "DataUtworzeniaWpisu": "2026-02-15T10:00:00+01:00"
+  },
+  {
+    "Index": 4,
+    "Nazwa": "Warsztaty druku filamentami elastycznymi",
+    "Data": "2026-12-12",
+    "Opis": "Planowane warsztaty z druku TPU i TPE: uszczelki, odbojniki i etui.",
+    "Zakonczone": false,
+    "Wyroznienie": false,
+    "Ocena": null,
+    "Budzet": 620.4,
+    "Uczestnicy": [
+      {
+        "Id": 2,
+        "Imie": "Anna",
+        "Nazwisko": "Kowalska",
+        "Stanowisko": "Członek",
+        "Koordynator": true
+      },
+      {
+        "Id": 3,
+        "Imie": "Piotr",
+        "Nazwisko": "Nowak",
+        "Stanowisko": "Skarbnik",
+        "Koordynator": false
+      }
+    ],
+    "Adres": {
+      "Miejsce": "Laboratorium materiałowe, sala 204",
+      "Ulica": "ul. Akademicka 16",
+      "Miasto": "Gliwice",
+      "Wspolrzedne": {
+        "Szerokosc": 50.2889,
+        "Dlugosc": 18.6772
+      }
+    },
+    "Tagi": [
+      { "Id": 5, "Nazwa": "Szkolenie" },
+      { "Id": 7, "Nazwa": "Materiały elastyczne" }
+    ],
+    "UzyteFilamenty": ["TPU 95A", "TPE"],
+    "DataUtworzeniaWpisu": "2026-11-20T14:45:00+01:00"
+  }
+]
