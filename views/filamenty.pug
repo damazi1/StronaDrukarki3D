@@ -1,0 +1,85 @@
+extends layout
+
+block content
+  .container.page-content
+    h1 Przegląd Filamentów FDM
+    p.lead Dobór odpowiedniego materiału to klucz do sukcesu każdego wydruku inżynieryjnego.
+
+    .data-actions
+      a.btn.btn-secondary(href="/filamenty/json" target="_blank") Wyświetl JSON
+      a.btn.btn-secondary(href="/filamenty/export") Eksportuj JSON
+      form.import-form
+        label(for="json-file") Importuj plik JSON
+        .file-upload
+          label.btn.btn-secondary.file-picker(for="json-file") Wybierz plik
+          input#json-file(type="file" accept="application/json,.json" required)
+          span.file-name Nie wybrano pliku
+        button.btn.btn-primary(type="submit") Importuj dane
+      p.import-status(role="status" aria-live="polite")
+      form.email-form(method="POST" action="/filamenty/email")
+        label(for="email") Wyślij JSON na e-mail
+        .email-controls
+          input#email(type="email" name="email" placeholder="adres@przyklad.pl" required)
+          button.btn.btn-primary(type="submit") Wyślij
+      if emailStatus === 'sent'
+        p.email-status.email-success JSON został wysłany na podany adres.
+      else if emailStatus === 'invalid'
+        p.email-status.email-error Podaj poprawny adres e-mail.
+      else if emailStatus === 'not-configured'
+        p.email-status.email-error Wysyłka e-mail nie jest jeszcze skonfigurowana na serwerze.
+      else if emailStatus === 'failed'
+        p.email-status.email-error Nie udało się wysłać wiadomości. Sprawdź konfigurację SMTP.
+
+    .tools-panel
+      form.filter-form(method="GET" action="/filamenty")
+        .form-field
+          label(for="temperatura") Temperatura dyszy (°C)
+          input#temperatura(type="number" name="temperatura" min="1" placeholder="np. 180" value=temperature)
+        .form-actions
+          button.btn.btn-primary(type="submit") Filtruj
+          a.btn.btn-secondary(href="/filamenty") Wyczyść
+
+      details.add-filament
+        summary.btn.btn-primary Dodaj nowy filament
+        form.filament-form(method="POST" action="/filamenty")
+          .form-field
+            label(for="material") Materiał
+            input#material(type="text" name="material" required)
+          .form-field
+            label(for="bedTemperature") Temperatura stołu
+            input#bedTemperature(type="text" name="bedTemperature" placeholder="np. 60 - 70°C")
+          .form-field
+            label(for="nozzleMin") Minimalna temperatura dyszy (°C)
+            input#nozzleMin(type="number" name="nozzleMin" min="1" required)
+          .form-field
+            label(for="nozzleMax") Maksymalna temperatura dyszy (°C)
+            input#nozzleMax(type="number" name="nozzleMax" min="1" required)
+          .form-field.form-field-wide
+            label(for="properties") Właściwości
+            input#properties(type="text" name="properties" placeholder="np. wytrzymały, elastyczny")
+          .form-field.form-field-wide
+            label(for="application") Zastosowanie
+            input#application(type="text" name="application" placeholder="np. obudowy, uchwyty")
+          button.btn.btn-primary(type="submit") Zapisz filament
+
+    if temperature
+      p.filter-result Wyniki dla temperatury #{temperature}°C: #{filamenty.length}
+
+    table.data-table
+      thead
+        tr
+          th Materiał
+          th Temp. dyszy
+          th Temp. stołu
+          th Główne właściwości
+          th Zastosowanie
+      tbody
+        each filament in filamenty
+          tr
+            td: strong= filament.material
+            td #{filament.nozzleMin} - #{filament.nozzleMax}°C
+            td= filament.bedTemperature
+            td= filament.properties
+            td= filament.application
+
+    script(src="/javascripts/filamenty.js")

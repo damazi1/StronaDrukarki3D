@@ -1,0 +1,30 @@
+extends layout
+
+block content
+  .container.page-content
+    h1 Osiągnięcia i Realizacje
+    p.lead Wybrane kamienie milowe w pracy projektowej i badawczej.
+
+    form.achievement-filter(method="GET" action="/osiagniecia")
+      .form-field
+        label(for="od") Od daty
+        input#od(type="date" name="od" value=dateFrom)
+      .form-field
+        label(for="do") Do daty
+        input#do(type="date" name="do" value=dateTo)
+      .form-actions
+        button.btn.btn-primary(type="submit") Filtruj
+        a.btn.btn-secondary(href="/osiagniecia") Wyczyść
+
+    if dateFrom || dateTo
+      p.filter-result Wyświetlono #{osiagniecia.length} osiągnięć dla wybranego okresu.
+
+    ul.timeline
+      each achievement in osiagniecia
+        li.timeline-item
+          .timeline-year= achievement.date
+          .timeline-content
+            h3= achievement.title
+            p= achievement.description
+      else
+        li.timeline-empty Brak osiągnięć w wybranym okresie.

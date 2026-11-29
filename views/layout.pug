@@ -1,0 +1,28 @@
+doctype html
+html(lang="pl")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title #{title} | Świat Druku 3D
+    link(rel="stylesheet" href="/stylesheets/style.css")
+  body
+    header.site-header
+      .container.header-inner
+        a.logo(href="/")
+          span.logo-icon ⬡
+          |  3D Vision
+        nav.nav-bar
+          ul.nav-list
+            li: a(href="/" class=(currentPage === 'home' ? 'active' : '')) Start
+            li: a(href="/druk3d" class=(currentPage === 'druk' ? 'active' : '')) Druk 3D
+            li: a(href="/filamenty" class=(currentPage === 'filamenty' ? 'active' : '')) Filamenty
+            li: a(href="/producenci" class=(currentPage === 'producenci' ? 'active' : '')) Producenci
+            li: a(href="/osiagniecia" class=(currentPage === 'osiagniecia' ? 'active' : '')) Osiągnięcia
+            li: a(href="/koloNaukowe" class=(currentPage === 'kolo' ? 'active' : '')) KN Trzeci Wymiar
+
+    main.site-main
+      block content
+
+    footer.site-footer
+      .container
+        p &copy; 2026 Dawid Ziora &bull; Koło Naukowe Trzeci Wymiar

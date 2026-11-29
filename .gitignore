@@ -1,0 +1,41 @@
+# Zależności Node.js
+node_modules/
+
+# Zmienne środowiskowe (np. dane SMTP do wysyłki e-maili)
+.env
+.env.*
+!.env.example
+
+# Logi
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache i pliki tymczasowe
+.npm/
+.eslintcache
+.cache/
+tmp/
+temp/
+coverage/
+
+# Zrzuty bazy Redis
+dump.rdb
+appendonly.aof
+appendonlydir/
+
+# Edytory i IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Lokalne ustawienia Claude Code
+.claude/settings.local.json

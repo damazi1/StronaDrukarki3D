@@ -1,0 +1,433 @@
+SET Filament:1:Nazwa "PLA"
+SET Filament:1:Typ "Standardowy"
+SET Filament:1:TemperaturaDyszyMin 195
+SET Filament:1:TemperaturaDyszyMax 215
+SET Filament:1:TemperaturaStolu "50 - 60°C"
+SET Filament:1:Gestosc 1.24
+SET Filament:1:SredniaCena 75
+SET Filament:1:Waluta "PLN/kg"
+SET Filament:1:Wlasciwosci "Łatwy w druku, niski skurcz, biodegradowalny"
+SET Filament:1:Zastosowanie "Modele poglądowe, figurki, dekoracje"
+SET Filament:1:WymagaKomory "Nie"
+SET Filament:1:Higroskopijnosc "Niska"
+SET Filament:1:PoziomTrudnosci 1
+DEL Filament:1:KompatybilneFilamenty
+RPUSH Filament:1:KompatybilneFilamenty "PLA Silk" "PLA-CF" "Wood PLA" "PVA" "TPU 95A" "TPE"
+SADD Filament:1:Producenci "Prusament" "Bambu Lab" "eSUN" "Polymaker" "Fiberlogy" "Spectrum Filaments" "Devil Design" "Rosa3D"
+SET "Filament:Nazwa:PLA" 1
+SADD Filamenty:Wszystkie 1
+SADD "Filamenty:Typ:Standardowy" 1
+ZADD Filamenty:RankingCena 75 1
+ZADD Filamenty:RankingTemperaturaMax 215 1
+ZADD Filamenty:RankingTrudnosc 1 1
+
+SET Filament:2:Nazwa "PET-G"
+SET Filament:2:Typ "Standardowy"
+SET Filament:2:TemperaturaDyszyMin 230
+SET Filament:2:TemperaturaDyszyMax 250
+SET Filament:2:TemperaturaStolu "70 - 85°C"
+SET Filament:2:Gestosc 1.27
+SET Filament:2:SredniaCena 80
+SET Filament:2:Waluta "PLN/kg"
+SET Filament:2:Wlasciwosci "Wytrzymałość chemiczna, elastyczność, odporność UV"
+SET Filament:2:Zastosowanie "Uchwyty, obudowy, elementy użytkowe"
+SET Filament:2:WymagaKomory "Nie"
+SET Filament:2:Higroskopijnosc "Średnia"
+SET Filament:2:PoziomTrudnosci 2
+DEL Filament:2:KompatybilneFilamenty
+RPUSH Filament:2:KompatybilneFilamenty "PET-CF" "TPU 95A" "TPE"
+SADD Filament:2:Producenci "Prusament" "Bambu Lab" "eSUN" "Polymaker" "Fiberlogy" "Spectrum Filaments" "Devil Design" "Rosa3D"
+SET "Filament:Nazwa:PET-G" 2
+SADD Filamenty:Wszystkie 2
+SADD "Filamenty:Typ:Standardowy" 2
+ZADD Filamenty:RankingCena 80 2
+ZADD Filamenty:RankingTemperaturaMax 250 2
+ZADD Filamenty:RankingTrudnosc 2 2
+
+SET Filament:3:Nazwa "ABS"
+SET Filament:3:Typ "Techniczny"
+SET Filament:3:TemperaturaDyszyMin 240
+SET Filament:3:TemperaturaDyszyMax 265
+SET Filament:3:TemperaturaStolu "95 - 110°C"
+SET Filament:3:Gestosc 1.04
+SET Filament:3:SredniaCena 80
+SET Filament:3:Waluta "PLN/kg"
+SET Filament:3:Wlasciwosci "Odporność termiczna, łatwość szlifowania"
+SET Filament:3:Zastosowanie "Części motoryzacyjne, obudowy"
+SET Filament:3:WymagaKomory "Tak"
+SET Filament:3:Higroskopijnosc "Niska"
+SET Filament:3:PoziomTrudnosci 3
+DEL Filament:3:KompatybilneFilamenty
+RPUSH Filament:3:KompatybilneFilamenty "ASA" "HIPS" "PC"
+SADD Filament:3:Producenci "Bambu Lab" "eSUN" "Polymaker" "Fiberlogy" "Spectrum Filaments" "Devil Design" "Rosa3D"
+SET "Filament:Nazwa:ABS" 3
+SADD Filamenty:Wszystkie 3
+SADD "Filamenty:Typ:Techniczny" 3
+ZADD Filamenty:RankingCena 80 3
+ZADD Filamenty:RankingTemperaturaMax 265 3
+ZADD Filamenty:RankingTrudnosc 3 3
+SADD Filamenty:WymagajaKomory 3
+
+SET Filament:4:Nazwa "ASA"
+SET Filament:4:Typ "Techniczny"
+SET Filament:4:TemperaturaDyszyMin 245
+SET Filament:4:TemperaturaDyszyMax 270
+SET Filament:4:TemperaturaStolu "90 - 110°C"
+SET Filament:4:Gestosc 1.07
+SET Filament:4:SredniaCena 100
+SET Filament:4:Waluta "PLN/kg"
+SET Filament:4:Wlasciwosci "Odporność na UV i warunki atmosferyczne"
+SET Filament:4:Zastosowanie "Elementy zewnętrzne, części maszyn"
+SET Filament:4:WymagaKomory "Tak"
+SET Filament:4:Higroskopijnosc "Niska"
+SET Filament:4:PoziomTrudnosci 3
+DEL Filament:4:KompatybilneFilamenty
+RPUSH Filament:4:KompatybilneFilamenty "ABS" "HIPS"
+SADD Filament:4:Producenci "Prusament" "Bambu Lab" "eSUN" "Polymaker" "Fiberlogy" "Spectrum Filaments" "Devil Design" "Rosa3D"
+SET "Filament:Nazwa:ASA" 4
+SADD Filamenty:Wszystkie 4
+SADD "Filamenty:Typ:Techniczny" 4
+ZADD Filamenty:RankingCena 100 4
+ZADD Filamenty:RankingTemperaturaMax 270 4
+ZADD Filamenty:RankingTrudnosc 3 4
+SADD Filamenty:WymagajaKomory 4
+
+SET Filament:5:Nazwa "TPU 95A"
+SET Filament:5:Typ "Elastyczny"
+SET Filament:5:TemperaturaDyszyMin 215
+SET Filament:5:TemperaturaDyszyMax 235
+SET Filament:5:TemperaturaStolu "40 - 50°C"
+SET Filament:5:Gestosc 1.21
+SET Filament:5:SredniaCena 130
+SET Filament:5:Waluta "PLN/kg"
+SET Filament:5:Wlasciwosci "Gumopodobny, elastyczny, tłumi drgania"
+SET Filament:5:Zastosowanie "Odbojniki, uszczelki, opony modeli RC"
+SET Filament:5:WymagaKomory "Nie"
+SET Filament:5:Higroskopijnosc "Wysoka"
+SET Filament:5:PoziomTrudnosci 3
+DEL Filament:5:KompatybilneFilamenty
+RPUSH Filament:5:KompatybilneFilamenty "PLA" "PET-G"
+SADD Filament:5:Producenci "Bambu Lab" "eSUN" "Polymaker" "Fiberlogy" "Spectrum Filaments" "Devil Design" "Rosa3D"
+SET "Filament:Nazwa:TPU 95A" 5
+SADD Filamenty:Wszystkie 5
+SADD "Filamenty:Typ:Elastyczny" 5
+ZADD Filamenty:RankingCena 130 5
+ZADD Filamenty:RankingTemperaturaMax 235 5
+ZADD Filamenty:RankingTrudnosc 3 5
+
+SET Filament:6:Nazwa "TPE"
+SET Filament:6:Typ "Elastyczny"
+SET Filament:6:TemperaturaDyszyMin 225
+SET Filament:6:TemperaturaDyszyMax 245
+SET Filament:6:TemperaturaStolu "40 - 60°C"
+SET Filament:6:Gestosc 1.20
+SET Filament:6:SredniaCena 150
+SET Filament:6:Waluta "PLN/kg"
+SET Filament:6:Wlasciwosci "Bardzo elastyczny i odporny na ścieranie"
+SET Filament:6:Zastosowanie "Etui, amortyzatory, elementy elastyczne"
+SET Filament:6:WymagaKomory "Nie"
+SET Filament:6:Higroskopijnosc "Wysoka"
+SET Filament:6:PoziomTrudnosci 4
+DEL Filament:6:KompatybilneFilamenty
+RPUSH Filament:6:KompatybilneFilamenty "PLA" "PET-G"
+SADD Filament:6:Producenci "Fiberlogy"
+SET "Filament:Nazwa:TPE" 6
+SADD Filamenty:Wszystkie 6
+SADD "Filamenty:Typ:Elastyczny" 6
+ZADD Filamenty:RankingCena 150 6
+ZADD Filamenty:RankingTemperaturaMax 245 6
+ZADD Filamenty:RankingTrudnosc 4 6
+
+SET Filament:7:Nazwa "Nylon"
+SET Filament:7:Typ "Techniczny"
+SET Filament:7:TemperaturaDyszyMin 245
+SET Filament:7:TemperaturaDyszyMax 275
+SET Filament:7:TemperaturaStolu "70 - 90°C"
+SET Filament:7:Gestosc 1.14
+SET Filament:7:SredniaCena 180
+SET Filament:7:Waluta "PLN/kg"
+SET Filament:7:Wlasciwosci "Wysoka wytrzymałość i odporność na uderzenia"
+SET Filament:7:Zastosowanie "Przekładnie, zawiasy, części mechaniczne"
+SET Filament:7:WymagaKomory "Tak"
+SET Filament:7:Higroskopijnosc "Bardzo wysoka"
+SET Filament:7:PoziomTrudnosci 4
+DEL Filament:7:KompatybilneFilamenty
+RPUSH Filament:7:KompatybilneFilamenty "PVA"
+SADD Filament:7:Producenci "eSUN" "Polymaker" "Fiberlogy"
+SET "Filament:Nazwa:Nylon" 7
+SADD Filamenty:Wszystkie 7
+SADD "Filamenty:Typ:Techniczny" 7
+ZADD Filamenty:RankingCena 180 7
+ZADD Filamenty:RankingTemperaturaMax 275 7
+ZADD Filamenty:RankingTrudnosc 4 7
+SADD Filamenty:WymagajaKomory 7
+
+SET Filament:8:Nazwa "PC"
+SET Filament:8:Typ "Techniczny"
+SET Filament:8:TemperaturaDyszyMin 260
+SET Filament:8:TemperaturaDyszyMax 300
+SET Filament:8:TemperaturaStolu "100 - 120°C"
+SET Filament:8:Gestosc 1.20
+SET Filament:8:SredniaCena 160
+SET Filament:8:Waluta "PLN/kg"
+SET Filament:8:Wlasciwosci "Sztywny, wytrzymały, odporny termicznie"
+SET Filament:8:Zastosowanie "Osłony, uchwyty, prototypy techniczne"
+SET Filament:8:WymagaKomory "Tak"
+SET Filament:8:Higroskopijnosc "Wysoka"
+SET Filament:8:PoziomTrudnosci 5
+DEL Filament:8:KompatybilneFilamenty
+RPUSH Filament:8:KompatybilneFilamenty "ABS"
+SADD Filament:8:Producenci "Prusament" "Bambu Lab" "eSUN" "Polymaker" "Spectrum Filaments"
+SET "Filament:Nazwa:PC" 8
+SADD Filamenty:Wszystkie 8
+SADD "Filamenty:Typ:Techniczny" 8
+ZADD Filamenty:RankingCena 160 8
+ZADD Filamenty:RankingTemperaturaMax 300 8
+ZADD Filamenty:RankingTrudnosc 5 8
+SADD Filamenty:WymagajaKomory 8
+
+SET Filament:9:Nazwa "HIPS"
+SET Filament:9:Typ "Podporowy"
+SET Filament:9:TemperaturaDyszyMin 225
+SET Filament:9:TemperaturaDyszyMax 245
+SET Filament:9:TemperaturaStolu "90 - 110°C"
+SET Filament:9:Gestosc 1.04
+SET Filament:9:SredniaCena 90
+SET Filament:9:Waluta "PLN/kg"
+SET Filament:9:Wlasciwosci "Lekki, łatwy w obróbce, rozpuszczalny w limonenie"
+SET Filament:9:Zastosowanie "Modele, podpory, obudowy"
+SET Filament:9:WymagaKomory "Tak"
+SET Filament:9:Higroskopijnosc "Niska"
+SET Filament:9:PoziomTrudnosci 3
+DEL Filament:9:KompatybilneFilamenty
+RPUSH Filament:9:KompatybilneFilamenty "ABS" "ASA"
+SADD Filament:9:Producenci "eSUN" "Fiberlogy" "Spectrum Filaments"
+SET "Filament:Nazwa:HIPS" 9
+SADD Filamenty:Wszystkie 9
+SADD "Filamenty:Typ:Podporowy" 9
+ZADD Filamenty:RankingCena 90 9
+ZADD Filamenty:RankingTemperaturaMax 245 9
+ZADD Filamenty:RankingTrudnosc 3 9
+SADD Filamenty:WymagajaKomory 9
+
+SET Filament:10:Nazwa "PVA"
+SET Filament:10:Typ "Podporowy"
+SET Filament:10:TemperaturaDyszyMin 175
+SET Filament:10:TemperaturaDyszyMax 195
+SET Filament:10:TemperaturaStolu "45 - 60°C"
+SET Filament:10:Gestosc 1.23
+SET Filament:10:SredniaCena 300
+SET Filament:10:Waluta "PLN/kg"
+SET Filament:10:Wlasciwosci "Rozpuszczalny w wodzie, łatwy do usunięcia"
+SET Filament:10:Zastosowanie "Rozpuszczalne podpory do złożonych modeli"
+SET Filament:10:WymagaKomory "Nie"
+SET Filament:10:Higroskopijnosc "Bardzo wysoka"
+SET Filament:10:PoziomTrudnosci 4
+DEL Filament:10:KompatybilneFilamenty
+RPUSH Filament:10:KompatybilneFilamenty "PLA" "PLA Silk" "PLA-CF" "Wood PLA" "Nylon"
+SADD Filament:10:Producenci "Bambu Lab" "eSUN" "Polymaker" "Spectrum Filaments"
+SET "Filament:Nazwa:PVA" 10
+SADD Filamenty:Wszystkie 10
+SADD "Filamenty:Typ:Podporowy" 10
+ZADD Filamenty:RankingCena 300 10
+ZADD Filamenty:RankingTemperaturaMax 195 10
+ZADD Filamenty:RankingTrudnosc 4 10
+
+SET Filament:11:Nazwa "PLA Silk"
+SET Filament:11:Typ "Dekoracyjny"
+SET Filament:11:TemperaturaDyszyMin 200
+SET Filament:11:TemperaturaDyszyMax 220
+SET Filament:11:TemperaturaStolu "50 - 60°C"
+SET Filament:11:Gestosc 1.24
+SET Filament:11:SredniaCena 90
+SET Filament:11:Waluta "PLN/kg"
+SET Filament:11:Wlasciwosci "Metaliczny połysk, łatwy w drukowaniu"
+SET Filament:11:Zastosowanie "Figurki, ozdoby, modele prezentacyjne"
+SET Filament:11:WymagaKomory "Nie"
+SET Filament:11:Higroskopijnosc "Niska"
+SET Filament:11:PoziomTrudnosci 1
+DEL Filament:11:KompatybilneFilamenty
+RPUSH Filament:11:KompatybilneFilamenty "PLA" "PLA-CF" "Wood PLA" "PVA"
+SADD Filament:11:Producenci "Bambu Lab" "eSUN" "Polymaker" "Spectrum Filaments" "Devil Design" "Rosa3D"
+SET "Filament:Nazwa:PLA Silk" 11
+SADD Filamenty:Wszystkie 11
+SADD "Filamenty:Typ:Dekoracyjny" 11
+ZADD Filamenty:RankingCena 90 11
+ZADD Filamenty:RankingTemperaturaMax 220 11
+ZADD Filamenty:RankingTrudnosc 1 11
+
+SET Filament:12:Nazwa "PLA-CF"
+SET Filament:12:Typ "Kompozytowy"
+SET Filament:12:TemperaturaDyszyMin 210
+SET Filament:12:TemperaturaDyszyMax 235
+SET Filament:12:TemperaturaStolu "50 - 65°C"
+SET Filament:12:Gestosc 1.29
+SET Filament:12:SredniaCena 140
+SET Filament:12:Waluta "PLN/kg"
+SET Filament:12:Wlasciwosci "Sztywniejszy dzięki włóknom węglowym"
+SET Filament:12:Zastosowanie "Lekko obciążone części konstrukcyjne"
+SET Filament:12:WymagaKomory "Nie"
+SET Filament:12:Higroskopijnosc "Niska"
+SET Filament:12:PoziomTrudnosci 2
+DEL Filament:12:KompatybilneFilamenty
+RPUSH Filament:12:KompatybilneFilamenty "PLA" "PLA Silk" "PVA"
+SADD Filament:12:Producenci "Bambu Lab" "eSUN" "Polymaker" "Devil Design"
+SET "Filament:Nazwa:PLA-CF" 12
+SADD Filamenty:Wszystkie 12
+SADD "Filamenty:Typ:Kompozytowy" 12
+ZADD Filamenty:RankingCena 140 12
+ZADD Filamenty:RankingTemperaturaMax 235 12
+ZADD Filamenty:RankingTrudnosc 2 12
+
+SET Filament:13:Nazwa "PET-CF"
+SET Filament:13:Typ "Kompozytowy"
+SET Filament:13:TemperaturaDyszyMin 250
+SET Filament:13:TemperaturaDyszyMax 280
+SET Filament:13:TemperaturaStolu "70 - 90°C"
+SET Filament:13:Gestosc 1.33
+SET Filament:13:SredniaCena 170
+SET Filament:13:Waluta "PLN/kg"
+SET Filament:13:Wlasciwosci "Sztywny, odporny chemicznie, stabilny wymiarowo"
+SET Filament:13:Zastosowanie "Przyrządy, wsporniki, elementy techniczne"
+SET Filament:13:WymagaKomory "Nie"
+SET Filament:13:Higroskopijnosc "Średnia"
+SET Filament:13:PoziomTrudnosci 3
+DEL Filament:13:KompatybilneFilamenty
+RPUSH Filament:13:KompatybilneFilamenty "PET-G"
+SADD Filament:13:Producenci "Prusament" "Bambu Lab" "Polymaker"
+SET "Filament:Nazwa:PET-CF" 13
+SADD Filamenty:Wszystkie 13
+SADD "Filamenty:Typ:Kompozytowy" 13
+ZADD Filamenty:RankingCena 170 13
+ZADD Filamenty:RankingTemperaturaMax 280 13
+ZADD Filamenty:RankingTrudnosc 3 13
+
+SET Filament:14:Nazwa "PP"
+SET Filament:14:Typ "Techniczny"
+SET Filament:14:TemperaturaDyszyMin 220
+SET Filament:14:TemperaturaDyszyMax 250
+SET Filament:14:TemperaturaStolu "80 - 100°C"
+SET Filament:14:Gestosc 0.90
+SET Filament:14:SredniaCena 160
+SET Filament:14:Waluta "PLN/kg"
+SET Filament:14:Wlasciwosci "Lekki, odporny chemicznie i zmęczeniowo"
+SET Filament:14:Zastosowanie "Pojemniki, zawiasy, części użytkowe"
+SET Filament:14:WymagaKomory "Nie"
+SET Filament:14:Higroskopijnosc "Niska"
+SET Filament:14:PoziomTrudnosci 5
+DEL Filament:14:KompatybilneFilamenty
+SADD Filament:14:Producenci "eSUN" "Fiberlogy"
+SET "Filament:Nazwa:PP" 14
+SADD Filamenty:Wszystkie 14
+SADD "Filamenty:Typ:Techniczny" 14
+ZADD Filamenty:RankingCena 160 14
+ZADD Filamenty:RankingTemperaturaMax 250 14
+ZADD Filamenty:RankingTrudnosc 5 14
+
+SET Filament:15:Nazwa "Wood PLA"
+SET Filament:15:Typ "Dekoracyjny"
+SET Filament:15:TemperaturaDyszyMin 190
+SET Filament:15:TemperaturaDyszyMax 220
+SET Filament:15:TemperaturaStolu "45 - 60°C"
+SET Filament:15:Gestosc 1.15
+SET Filament:15:SredniaCena 110
+SET Filament:15:Waluta "PLN/kg"
+SET Filament:15:Wlasciwosci "Zawiera włókna drewna, można go szlifować i barwić"
+SET Filament:15:Zastosowanie "Dekoracje, makiety, przedmioty artystyczne"
+SET Filament:15:WymagaKomory "Nie"
+SET Filament:15:Higroskopijnosc "Średnia"
+SET Filament:15:PoziomTrudnosci 2
+DEL Filament:15:KompatybilneFilamenty
+RPUSH Filament:15:KompatybilneFilamenty "PLA" "PLA Silk" "PVA"
+SADD Filament:15:Producenci "Bambu Lab" "eSUN" "Fiberlogy" "Spectrum Filaments" "Rosa3D"
+SET "Filament:Nazwa:Wood PLA" 15
+SADD Filamenty:Wszystkie 15
+SADD "Filamenty:Typ:Dekoracyjny" 15
+ZADD Filamenty:RankingCena 110 15
+ZADD Filamenty:RankingTemperaturaMax 220 15
+ZADD Filamenty:RankingTrudnosc 2 15
+
+SADD Filamenty:Typy "Dekoracyjny" "Elastyczny" "Kompozytowy" "Podporowy" "Standardowy" "Techniczny"
+SET Filament:LicznikId 15
+
+SET Producent:1:Nazwa "Prusament"
+SET Producent:1:Kraj "Czechy"
+SET Producent:1:Miasto "Praga"
+SET Producent:1:StronaWWW "https://www.prusa3d.com"
+SET Producent:1:RokZalozenia 2018
+DEL Producent:1:Filamenty
+RPUSH Producent:1:Filamenty "PLA" "PET-G" "ASA" "PC" "PET-CF"
+SADD Producenci:Wszyscy 1
+SADD "Producenci:Kraj:Czechy" 1
+
+SET Producent:2:Nazwa "Bambu Lab"
+SET Producent:2:Kraj "Chiny"
+SET Producent:2:Miasto "Shenzhen"
+SET Producent:2:StronaWWW "https://bambulab.com"
+SET Producent:2:RokZalozenia 2020
+DEL Producent:2:Filamenty
+RPUSH Producent:2:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PC" "PVA" "PLA Silk" "PLA-CF" "PET-CF" "Wood PLA"
+SADD Producenci:Wszyscy 2
+SADD "Producenci:Kraj:Chiny" 2
+
+SET Producent:3:Nazwa "eSUN"
+SET Producent:3:Kraj "Chiny"
+SET Producent:3:Miasto "Shenzhen"
+SET Producent:3:StronaWWW "https://www.esun3d.com"
+SET Producent:3:RokZalozenia 2002
+DEL Producent:3:Filamenty
+RPUSH Producent:3:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "Nylon" "PC" "HIPS" "PVA" "PLA Silk" "PLA-CF" "PP" "Wood PLA"
+SADD Producenci:Wszyscy 3
+SADD "Producenci:Kraj:Chiny" 3
+
+SET Producent:4:Nazwa "Polymaker"
+SET Producent:4:Kraj "Chiny"
+SET Producent:4:Miasto "Changshu"
+SET Producent:4:StronaWWW "https://polymaker.com"
+SET Producent:4:RokZalozenia 2012
+DEL Producent:4:Filamenty
+RPUSH Producent:4:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "Nylon" "PC" "PVA" "PLA Silk" "PLA-CF" "PET-CF"
+SADD Producenci:Wszyscy 4
+SADD "Producenci:Kraj:Chiny" 4
+
+SET Producent:5:Nazwa "Fiberlogy"
+SET Producent:5:Kraj "Polska"
+SET Producent:5:Miasto "Brzezie"
+SET Producent:5:StronaWWW "https://fiberlogy.com"
+SET Producent:5:RokZalozenia 2014
+DEL Producent:5:Filamenty
+RPUSH Producent:5:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "TPE" "Nylon" "HIPS" "PP" "Wood PLA"
+SADD Producenci:Wszyscy 5
+SADD "Producenci:Kraj:Polska" 5
+
+SET Producent:6:Nazwa "Spectrum Filaments"
+SET Producent:6:Kraj "Polska"
+SET Producent:6:Miasto "Pęcice"
+SET Producent:6:StronaWWW "https://spectrumfilaments.com"
+SET Producent:6:RokZalozenia 2014
+DEL Producent:6:Filamenty
+RPUSH Producent:6:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PC" "HIPS" "PVA" "PLA Silk" "Wood PLA"
+SADD Producenci:Wszyscy 6
+SADD "Producenci:Kraj:Polska" 6
+
+SET Producent:7:Nazwa "Devil Design"
+SET Producent:7:Kraj "Polska"
+SET Producent:7:Miasto "Mikołów"
+SET Producent:7:StronaWWW "https://devildesign.com"
+SET Producent:7:RokZalozenia 2014
+DEL Producent:7:Filamenty
+RPUSH Producent:7:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PLA Silk" "PLA-CF"
+SADD Producenci:Wszyscy 7
+SADD "Producenci:Kraj:Polska" 7
+
+SET Producent:8:Nazwa "Rosa3D"
+SET Producent:8:Kraj "Polska"
+SET Producent:8:Miasto "Stare Kurowo"
+SET Producent:8:StronaWWW "https://rosa3d.pl"
+SET Producent:8:RokZalozenia 2015
+DEL Producent:8:Filamenty
+RPUSH Producent:8:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PLA Silk" "Wood PLA"
+SADD Producenci:Wszyscy 8
+SADD "Producenci:Kraj:Polska" 8
+
+SET Producent:LicznikId 8
