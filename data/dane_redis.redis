@@ -355,6 +355,7 @@ SET Producent:1:Kraj "Czechy"
 SET Producent:1:Miasto "Praga"
 SET Producent:1:StronaWWW "https://www.prusa3d.com"
 SET Producent:1:RokZalozenia 2018
+SET Producent:1:Opis "Filamenty produkowane przez Prusa Research w Pradze, znane z bardzo wąskiej tolerancji średnicy i publikowanych parametrów każdej szpuli."
 DEL Producent:1:Filamenty
 RPUSH Producent:1:Filamenty "PLA" "PET-G" "ASA" "PC" "PET-CF"
 SADD Producenci:Wszyscy 1
@@ -365,6 +366,7 @@ SET Producent:2:Kraj "Chiny"
 SET Producent:2:Miasto "Shenzhen"
 SET Producent:2:StronaWWW "https://bambulab.com"
 SET Producent:2:RokZalozenia 2020
+SET Producent:2:Opis "Producent drukarek 3D oferujący własną linię filamentów dopasowanych do systemu AMS i gotowych profili w Bambu Studio."
 DEL Producent:2:Filamenty
 RPUSH Producent:2:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PC" "PVA" "PLA Silk" "PLA-CF" "PET-CF" "Wood PLA"
 SADD Producenci:Wszyscy 2
@@ -375,6 +377,7 @@ SET Producent:3:Kraj "Chiny"
 SET Producent:3:Miasto "Shenzhen"
 SET Producent:3:StronaWWW "https://www.esun3d.com"
 SET Producent:3:RokZalozenia 2002
+SET Producent:3:Opis "Jeden z najstarszych producentów filamentów na świecie, z bardzo szeroką ofertą materiałów standardowych i technicznych."
 DEL Producent:3:Filamenty
 RPUSH Producent:3:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "Nylon" "PC" "HIPS" "PVA" "PLA Silk" "PLA-CF" "PP" "Wood PLA"
 SADD Producenci:Wszyscy 3
@@ -385,6 +388,7 @@ SET Producent:4:Kraj "Chiny"
 SET Producent:4:Miasto "Changshu"
 SET Producent:4:StronaWWW "https://polymaker.com"
 SET Producent:4:RokZalozenia 2012
+SET Producent:4:Opis "Producent nastawiony na materiały inżynieryjne, rozwijający m.in. serie PolyLite, PolyMax i Fiberon."
 DEL Producent:4:Filamenty
 RPUSH Producent:4:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "Nylon" "PC" "PVA" "PLA Silk" "PLA-CF" "PET-CF"
 SADD Producenci:Wszyscy 4
@@ -395,6 +399,7 @@ SET Producent:5:Kraj "Polska"
 SET Producent:5:Miasto "Brzezie"
 SET Producent:5:StronaWWW "https://fiberlogy.com"
 SET Producent:5:RokZalozenia 2014
+SET Producent:5:Opis "Polski producent filamentów z szeroką gamą materiałów technicznych i elastycznych, eksportujący swoje produkty do wielu krajów."
 DEL Producent:5:Filamenty
 RPUSH Producent:5:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "TPE" "Nylon" "HIPS" "PP" "Wood PLA"
 SADD Producenci:Wszyscy 5
@@ -405,6 +410,7 @@ SET Producent:6:Kraj "Polska"
 SET Producent:6:Miasto "Pęcice"
 SET Producent:6:StronaWWW "https://spectrumfilaments.com"
 SET Producent:6:RokZalozenia 2014
+SET Producent:6:Opis "Polska marka znana z bogatej palety kolorów i materiałów specjalnych, m.in. z wypełnieniem drewnianym."
 DEL Producent:6:Filamenty
 RPUSH Producent:6:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PC" "HIPS" "PVA" "PLA Silk" "Wood PLA"
 SADD Producenci:Wszyscy 6
@@ -415,6 +421,7 @@ SET Producent:7:Kraj "Polska"
 SET Producent:7:Miasto "Mikołów"
 SET Producent:7:StronaWWW "https://devildesign.com"
 SET Producent:7:RokZalozenia 2014
+SET Producent:7:Opis "Polski producent oferujący przystępne cenowo filamenty do codziennego druku, popularny wśród hobbystów."
 DEL Producent:7:Filamenty
 RPUSH Producent:7:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PLA Silk" "PLA-CF"
 SADD Producenci:Wszyscy 7
@@ -425,6 +432,7 @@ SET Producent:8:Kraj "Polska"
 SET Producent:8:Miasto "Stare Kurowo"
 SET Producent:8:StronaWWW "https://rosa3d.pl"
 SET Producent:8:RokZalozenia 2015
+SET Producent:8:Opis "Polska firma produkująca filamenty z naciskiem na powtarzalną jakość i szeroki wybór kolorów."
 DEL Producent:8:Filamenty
 RPUSH Producent:8:Filamenty "PLA" "PET-G" "ABS" "ASA" "TPU 95A" "PLA Silk" "Wood PLA"
 SADD Producenci:Wszyscy 8

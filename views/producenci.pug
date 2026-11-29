@@ -28,7 +28,12 @@ block content
         h3 Druk 3D dla każdego
         p Firma, która dzięki serii Ender-3 przyczyniła się do popularyzacji druku 3D i obecnie rozwija szybkie modele K1 oraz Ender.
 
-    h2 Producenci filamentów
+    h2#producenci-filamentow Producenci filamentów
+    if kraje.length
+      nav.kraj-filter(aria-label="Filtruj producentów po kraju")
+        a.btn(class=wybranyKraj ? 'btn-secondary' : 'btn-primary' href="/producenci#producenci-filamentow") Wszystkie (#{liczbaWszystkich})
+        each kraj in kraje
+          a.btn(class=wybranyKraj === kraj.nazwa ? 'btn-primary' : 'btn-secondary' href=`/producenci?kraj=${encodeURIComponent(kraj.nazwa)}#producenci-filamentow`) #{kraj.nazwa} (#{kraj.liczba})
     if producenci.length
       .grid-3
         each producent in producenci
@@ -38,5 +43,6 @@ block content
             if producent.stronaWWW
               p
                 a.link-producent(href=producent.stronaWWW target="_blank" rel="noopener noreferrer")= producent.stronaWWW
+            a.btn.btn-secondary.btn-filamenty(href=`/producenci/${producent.id}`) Dostępne filamenty
     else
       p Brak producentów w bazie danych.

@@ -508,12 +508,50 @@ body {
     grid-template-columns: 1fr;
   }
 }
-
   .link-producent {
-    color: #e65100;
+    color: rgba(92, 206, 255, 0.76);
     text-decoration: none;
     }
   .link-producent:hover {
-    color: #ff8f00;
+    color: rgba(173, 231, 255, 0.781);
     text-decoration: underline;
   }
+/* Producenci - przycisk i widok szczegółów */
+.btn-filamenty {
+  margin-top: 1rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--primary);
+}
+
+.producent-opis {
+  margin-bottom: 2rem;
+}
+
+.filament-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+/* Producenci - filtr po kraju */
+.kraj-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.kraj-filter .btn {
+  padding: 0.5rem 1rem;
+}

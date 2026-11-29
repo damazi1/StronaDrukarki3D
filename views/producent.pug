@@ -1,0 +1,25 @@
+extends layout
+
+block content
+  .container.page-content
+    a.back-link(href="/producenci") ← Wróć do listy producentów
+
+    h1
+      if producent.stronaWWW
+        a.link-producent(href=producent.stronaWWW target="_blank" rel="noopener noreferrer")= producent.nazwa
+      else
+        = producent.nazwa
+
+    p.lead #{producent.kraj} - #{producent.miasto} - #{producent.rokZalozenia}
+
+    if producent.opis
+      .card.producent-opis
+        p= producent.opis
+
+    h2 Dostępne filamenty
+    if producent.filamenty.length
+      ul.filament-badges
+        each filament in producent.filamenty
+          li.badge= filament
+    else
+      p Ten producent nie ma przypisanych filamentów.
